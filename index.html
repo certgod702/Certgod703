@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CompTIA Trainer</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 20px auto; }
+    .hidden { display: none; }
+    #quizArea { margin-top: 20px; }
+    #choicesList button { display: block; margin: 5px 0; width: 100%; text-align: left; }
+    #statusBar { margin-bottom: 10px; }
+    #feedbackSection { margin-top: 10px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>CompTIA Trainer</h1>
+
+  <div id="controls">
+    <label for="examSelect">Choose exam:</label>
+    <select id="examSelect">
+      <option value="APLUS">CompTIA A+</option>
+      <option value="NETPLUS">Network+</option>
+      <option value="SECPLUS">Security+</option>
+    </select>
+
+    <button id="startBtn">Start Quiz</button>
+  </div>
+
+  <div id="quizArea" class="hidden">
+    <div id="statusBar">
+      <span id="questionCounter"></span> |
+      <span id="scoreDisplay"></span>
+    </div>
+
+    <h2 id="questionText"></h2>
+    <ul id="choicesList"></ul>
+
+    <div id="feedbackSection">
+      <p id="feedbackText"></p>
+      <p id="explanationText"></p>
+    </div>
+
+    <button id="nextBtn">Next Question</button>
+  </div>
+
+  <div id="resultsSection" class="hidden">
+    <h2>Results</h2>
+    <p id="resultsSummary"></p>
+    <button id="restartBtn">Restart</button>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
